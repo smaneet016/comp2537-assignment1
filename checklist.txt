@@ -1,0 +1,15 @@
+Student Name: Maneet Singh
+Student Set: 1-C
+
+[x] Home page shows signup/login if logged out and members/logout if logged in.
+[x] Members page displays 1 of 3 random images.
+[x] Members page redirects if no valid session.
+[x] Signout ends the session.
+[x] 404 page catches invalid routes and uses status 404.
+[x] Session information is stored in MongoDB and expires after 1 hour.
+[x] Password is BCrypted in MongoDB.
+[x] Site is hosted on Render.
+[x] Secrets are stored in .env.
+[x] .env is NOT in GitHub repo.
+
+50/50

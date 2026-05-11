@@ -1,0 +1,25 @@
+<%- include("templates/header") %>
+
+<div class="bg-white rounded shadow-sm p-4">
+  <h1>Hello, <%= session.name %>.</h1>
+  <p class="lead">Welcome to the members only page.</p>
+
+  <h2 class="h4 mt-4">Images</h2>
+
+  <div class="row g-4">
+    <% images.forEach((image) => { %>
+      <div class="col-12 col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="/<%= image %>" class="card-img-top img-fluid" alt="Member image" />
+        </div>
+      </div>
+    <% }); %>
+  </div>
+
+  <div class="mt-4">
+    <a href="/" class="btn btn-outline-primary">Home</a>
+    <a href="/logout" class="btn btn-danger">Sign Out</a>
+  </div>
+</div>
+
+<%- include("templates/footer") %>

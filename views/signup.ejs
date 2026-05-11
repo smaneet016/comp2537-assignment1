@@ -1,0 +1,42 @@
+<%- include("templates/header") %>
+
+<div class="row justify-content-center">
+  <div class="col-md-6 col-lg-5">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h1 class="h3 mb-4">Create User</h1>
+
+        <% if (error) { %>
+          <div class="alert alert-danger">
+            <%= error %>
+          </div>
+        <% } %>
+
+        <form action="/signupSubmit" method="POST">
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input class="form-control" type="text" name="name" />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input class="form-control" type="email" name="email" />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input class="form-control" type="password" name="password" />
+          </div>
+
+          <button class="btn btn-primary w-100" type="submit">Sign Up</button>
+        </form>
+
+        <p class="mt-3 mb-0">
+          Already have an account? <a href="/login">Log in</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<%- include("templates/footer") %>

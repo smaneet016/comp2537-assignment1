@@ -1,0 +1,19 @@
+<%- include("templates/header") %>
+
+<section class="p-5 bg-white rounded shadow-sm text-center">
+  <% if (session.authenticated) { %>
+    <h1 class="display-5">Hello, <%= session.name %>.</h1>
+    <p class="lead">You are logged in.</p>
+
+    <a href="/members" class="btn btn-primary">Go to Members Area</a>
+    <a href="/logout" class="btn btn-outline-danger">Logout</a>
+  <% } else { %>
+    <h1 class="display-5">Welcome</h1>
+    <p class="lead">Please sign up or log in.</p>
+
+    <a href="/signup" class="btn btn-primary">Sign Up</a>
+    <a href="/login" class="btn btn-outline-primary">Log In</a>
+  <% } %>
+</section>
+
+<%- include("templates/footer") %>

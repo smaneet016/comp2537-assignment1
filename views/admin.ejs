@@ -1,0 +1,27 @@
+<%- include("templates/header") %>
+
+<div class="bg-white rounded shadow-sm p-4">
+  <h1>Admin Page</h1>
+  <p class="lead">List of all users and their account types.</p>
+
+  <div class="table-responsive">
+    <table class="table table-striped align-middle">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>User Type</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <% users.forEach((user) => { %>
+          <%- include("templates/user", { user }) %>
+        <% }); %>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<%- include("templates/footer") %>

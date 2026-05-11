@@ -1,0 +1,22 @@
+<tr>
+  <td><%= user.name %></td>
+  <td><%= user.email %></td>
+  <td>
+    <% if (user.user_type === "admin") { %>
+      <span class="badge bg-success">admin</span>
+    <% } else { %>
+      <span class="badge bg-secondary">user</span>
+    <% } %>
+  </td>
+  <td>
+    <% if (user.user_type === "admin") { %>
+      <form action="/admin/demote/<%= user._id %>" method="POST" class="d-inline">
+        <button class="btn btn-warning btn-sm" type="submit">Demote to User</button>
+      </form>
+    <% } else { %>
+      <form action="/admin/promote/<%= user._id %>" method="POST" class="d-inline">
+        <button class="btn btn-success btn-sm" type="submit">Promote to Admin</button>
+      </form>
+    <% } %>
+  </td>
+</tr>
